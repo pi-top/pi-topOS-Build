@@ -4,8 +4,8 @@
 
   vars:
     image_folder: ./
-    image_name: 2022-09-22-raspios-bullseye-armhf
-    raspi_os_url: https://downloads.raspberrypi.org/raspios_armhf/images/raspios_armhf-2022-09-26/2022-09-22-raspios-bullseye-armhf.img.xz
+    image_name: 2025-05-06-raspios-bookworm-armhf
+    raspi_os_url: https://downloads.raspberrypi.org/raspios_armhf/images/raspios_armhf-2025-05-07/2025-05-06-raspios-bookworm-armhf.img.xz
   tasks:
 
     - name: Check if we have it locally
